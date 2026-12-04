@@ -1,0 +1,2 @@
+# elkriz
+pembuatan dulu
